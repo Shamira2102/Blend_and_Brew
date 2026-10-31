@@ -86,7 +86,6 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 ## 📋 Project Information
 
-| | |
 | **Project Name** | Blend & Brew Café |
 | **Category** | UI/UX Design |
 | **Design Tool** | Figma |
@@ -97,7 +96,8 @@ To design a visually engaging and user-friendly digital café platform that simp
 ## 👩‍💻 Author
 
 **Shamira Shaheen S**
-Computer Science and Design, Sona College of Technology
+Computer Science and Design student
+Sona College of Technology
 
 ---
 
