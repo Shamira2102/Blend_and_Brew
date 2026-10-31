@@ -95,9 +95,7 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 ## 👩‍💻 Author
 
-**Shamira Shaheen S**
-Computer Science and Design student
-Sona College of Technology
+**Shamira Shaheen S** | Computer Science and Design Student | Sona College of Technology
 
 ---
 
