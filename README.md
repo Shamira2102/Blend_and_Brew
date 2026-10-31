@@ -6,6 +6,10 @@
 
 *Where every cup tells a story, and every click creates an experience.*
 
+![Category](https://img.shields.io/badge/Category-UI%2FUX%20Design-8B5E3C?style=for-the-badge)
+![Tool](https://img.shields.io/badge/Design%20Tool-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Approach](https://img.shields.io/badge/Approach-User--Centered%20Design-C69C6D?style=for-the-badge)
+
 </div>
 
 ---
@@ -22,15 +26,16 @@ The project transforms the traditional café visit into a convenient digital jou
 
 Watch the screen-recorded walkthrough of the Blend & Brew Café interface, navigation, and interactive design elements.
 
-[▶ Watch Project Demo](https://drive.google.com/file/d/1kbBXHOHXBIxxAO0e0mL9xQxxXroOhxGa/view?usp=drive_link)
+[▶ Watch Project Demo](ADD_YOUR_VIDEO_LINK_HERE)
 
-🔗 **Figma Prototype:** [View Interactive Prototype](https://www.figma.com/design/HhEQjWblSUQsvlwiM7qf0o/Blend---Brew-Cafe?node-id=0-1&t=3XGEaGDYQhQel91z-1)
+🔗 **Figma Prototype:** [View Interactive Prototype](ADD_YOUR_FIGMA_LINK_HERE)
 
 ---
 
 ## ✨ Key Features
 
 | Feature | Description |
+|---|---|
 | 🏠 **Modern Landing Page** | Visually appealing homepage with café branding and engaging visuals |
 | 📋 **Interactive Menu** | Browse food and beverage categories with clear product details |
 | 🍵 **Product Details** | Explore individual items, descriptions, and pricing |
@@ -71,6 +76,7 @@ Homepage → Menu Categories → Select Item → Customize → Add to Cart → R
 ## 🛠️ Tools & Technologies
 
 | Purpose | Tool |
+|---|---|
 | UI/UX Design | Figma |
 | Prototyping | Figma Interactive Prototyping |
 | Design Approach | User-Centered Design |
@@ -86,6 +92,8 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 ## 📋 Project Information
 
+| | |
+|---|---|
 | **Project Name** | Blend & Brew Café |
 | **Category** | UI/UX Design |
 | **Design Tool** | Figma |
@@ -95,7 +103,8 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 ## 👩‍💻 Author
 
-**Shamira Shaheen S** | Computer Science and Design Student | Sona College of Technology
+**Shamira Shaheen S**
+Computer Science and Design, Sona College of Technology
 
 ---
 
