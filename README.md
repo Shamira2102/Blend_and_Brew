@@ -90,6 +90,9 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 
 ## 📋 Project Information
+
+| | |
+|---|---|
 | **Project Name** | Blend & Brew Café |
 | **Category** | UI/UX Design |
 | **Design Tool** | Figma |
