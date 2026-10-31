@@ -45,7 +45,7 @@ Watch the screen-recorded walkthrough of the Blend & Brew Café interface, navig
 | 📱 **Responsive Design** | Consistent usability across screen sizes |
 | 🧭 **Intuitive Navigation** | Simple structure for effortless browsing |
 
----
+
 
 ## 🎨 Design Highlights
 
@@ -56,7 +56,6 @@ Watch the screen-recorded walkthrough of the Blend & Brew Café interface, navig
 - 👥 User-centered interface design
 - 🧩 Consistent components and visual styling
 
----
 
 ## 🔄 User Journey
 
@@ -71,7 +70,7 @@ Homepage → Menu Categories → Select Item → Customize → Add to Cart → R
 5. **Add** selected items to the cart
 6. **Review** the order and proceed to checkout
 
----
+
 
 ## 🛠️ Tools & Technologies
 
@@ -82,18 +81,15 @@ Homepage → Menu Categories → Select Item → Customize → Add to Cart → R
 | Design Approach | User-Centered Design |
 | Version Control | Git & GitHub |
 
----
+
 
 ## 🎯 Project Objective
 
 To design a visually engaging and user-friendly digital café platform that simplifies menu exploration and online ordering while maintaining a consistent and memorable café brand identity.
 
----
+
 
 ## 📋 Project Information
-
-| | |
-|---|---|
 | **Project Name** | Blend & Brew Café |
 | **Category** | UI/UX Design |
 | **Design Tool** | Figma |
@@ -103,8 +99,7 @@ To design a visually engaging and user-friendly digital café platform that simp
 
 ## 👩‍💻 Author
 
-**Shamira Shaheen S**
-Computer Science and Design, Sona College of Technology
+**Shamira Shaheen S** | Computer Science and Design | Sona College of Technology
 
 ---
 
