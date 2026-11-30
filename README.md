@@ -1,115 +1,227 @@
 <div align="center">
 
-# ☕ Blend & Brew Café
+# ☕ Blend & Brew
 
-### A Modern & Interactive Café Experience
+### A Modern Cafe Website & Mobile App UI/UX Design
 
-*Where every cup tells a story, and every click creates an experience.*
-
-![Category](https://img.shields.io/badge/Category-UI%2FUX%20Design-8B5E3C?style=for-the-badge)
-![Tool](https://img.shields.io/badge/Design%20Tool-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Approach](https://img.shields.io/badge/Approach-User--Centered%20Design-C69C6D?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![UI/UX](https://img.shields.io/badge/Category-UI%2FUX%20Design-6F4E37?style=for-the-badge)
+![Font](https://img.shields.io/badge/Font-Poppins-000000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Type-Design%20Prototype-C8A97E?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📖 Overview
+## 📌 Introduction
 
-**Blend & Brew Café** is a modern café UI/UX design project that creates an aesthetically pleasing, user-friendly, and seamless digital café experience. It combines warm visual elements, elegant layouts, intuitive navigation, and a clean interface to make online café browsing and ordering simple and engaging.
+**Blend & Brew** is a café-focused **UI/UX design project** created in **Figma**. It presents a warm, elegant, and user-friendly digital experience for café customers across both **website** and **mobile application** interfaces.
 
-The project transforms the traditional café visit into a convenient digital journey, where users can explore the menu, discover beverages, customize their orders, and check out smoothly.
+The design helps customers explore the café's offerings, interact with a digital menu, experience an AR-based menu concept, and access table reservations through one consistent interface.
 
 ---
 
-## 🎥 Project Demo
+## 🔗 Demo & Live Links
 
-Watch the screen-recorded walkthrough of the Blend & Brew Café interface, navigation, and interactive design elements.
+- 🎥 **Demo Video:** https://drive.google.com/file/d/1kbBXHOHXBIxxAO0e0mL9xQxxXroOhxGa/view?usp=sharing
 
-[▶ Watch Project Demo](ADD_YOUR_VIDEO_LINK_HERE)
+## 🎨 Prototype
 
-🔗 **Figma Prototype:** [View Interactive Prototype](ADD_YOUR_FIGMA_LINK_HERE)
+Explore the interactive Figma prototype:
+
+👉 **[View Figma Prototype](https://www.figma.com/proto/HhEQjWblSUQsvlwiM7qf0o/Blend---Brew-Cafe?node-id=4-7&p=f&t=AgU22Qu5fggpr4K1-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A7)**
+
+---
+
+## 📖 Project Overview
+
+| Detail | Description |
+|---|---|
+| **Project Name** | Blend & Brew |
+| **Category** | UI/UX Design |
+| **Project Type** | Café Website and Mobile Application Design |
+| **Design Tool** | Figma |
+| **Deliverable** | Interactive Figma Prototype |
+
+Blend & Brew explores how a café can offer a convenient digital experience that combines visual appeal with practical customer interactions. It maintains a consistent look and feel across web and mobile screens.
+
+---
+
+## ❗ Problem Statement
+
+Many cafés rely on static menus, walk-in table availability, and limited digital presence. This can lead to:
+
+- Difficulty browsing and understanding menu offerings.
+- Little interactivity or engagement for customers.
+- Inconvenient table booking.
+- Inconsistent experiences between web and mobile platforms.
+
+**Blend & Brew** addresses these challenges with a cohesive, visually engaging, and easy-to-navigate digital interface.
+
+---
+
+## 🎯 Project Objectives
+
+- Design an intuitive and visually attractive café interface.
+- Provide an organized digital menu experience.
+- Incorporate an Augmented Reality (AR) menu concept.
+- Include a table reservation experience.
+- Maintain consistent design elements across web and mobile interfaces.
+- Improve navigation and overall usability.
+
+---
+
+## 🧠 Design Concept and Approach
+
+The design follows a **warm, minimal, and elegant** visual identity inspired by café culture, built on these principles:
+
+| Principle | Description |
+|---|---|
+| **User-Friendly Navigation** | Simple, predictable paths to menu, AR menu, and reservations |
+| **Consistent Colour Usage** | A cohesive brown and cream palette throughout |
+| **Clear Visual Hierarchy** | Content is structured so important elements stand out |
+| **Readable Typography** | A single font family used consistently |
+| **Organized Content** | Information is grouped logically and kept uncluttered |
+| **Consistent Components** | Interface elements are reused across screens |
+| **Welcoming Aesthetic** | A cozy visual tone that matches the café experience |
 
 ---
 
 ## ✨ Key Features
 
+> The features below are **design concepts represented in the Figma prototype**. They are not technically implemented.
+
 | Feature | Description |
 |---|---|
-| 🏠 **Modern Landing Page** | Visually appealing homepage with café branding and engaging visuals |
-| 📋 **Interactive Menu** | Browse food and beverage categories with clear product details |
-| 🍵 **Product Details** | Explore individual items, descriptions, and pricing |
-| 🎛️ **Drink Customization** | Personalize beverages according to user preferences |
-| 🛒 **Shopping Cart** | Review selected items and manage orders |
-| 💳 **Seamless Checkout** | Streamlined ordering flow for a convenient experience |
-| 📱 **Responsive Design** | Consistent usability across screen sizes |
-| 🧭 **Intuitive Navigation** | Simple structure for effortless browsing |
+| ☕ **Café Digital Interface** | A dedicated interface designed around the Blend & Brew brand |
+| 📋 **Digital Menu** | An organized menu experience for exploring café offerings |
+| 🥽 **AR-Based Menu Concept** | An interactive concept for exploring menu items using Augmented Reality |
+| 📅 **Table Reservation** | A digital reservation experience for table booking |
+| 📱 **Responsive Design Approach** | Web and mobile layouts designed with attention to screen sizes and usability |
 
+---
 
+## 🥽 AR-Based Menu Concept
 
-## 🎨 Design Highlights
+The AR menu is a **design concept** meant to give customers a more immersive and interactive way to explore menu items.
 
-- 🟤 Warm, café-inspired color palette
-- 🔤 Clean typography with a balanced visual hierarchy
-- 📐 Modern layouts with consistent spacing
-- 📸 High-quality food and beverage imagery
-- 👥 User-centered interface design
-- 🧩 Consistent components and visual styling
+- Shows how AR could enhance the menu browsing experience.
+- Illustrates the interface and user interaction for the AR experience.
+- **Does not** include a working AR implementation. It is a UI/UX representation only.
 
+---
 
-## 🔄 User Journey
+## 📅 Table Reservation Concept
 
-```
-Homepage → Menu Categories → Select Item → Customize → Add to Cart → Review Order → Checkout
-```
+The reservation interface shows how customers could access the café's table booking experience digitally.
 
-1. **Explore** the café homepage
-2. **Browse** available menu categories
-3. **Select** a food or beverage item
-4. **View** product information and customize the selection
-5. **Add** selected items to the cart
-6. **Review** the order and proceed to checkout
+- Designed as a clear, simple reservation flow.
+- Presented as a UI/UX prototype.
+- **Does not** include a functional booking system or backend integration.
 
+---
 
+## 📐 UI/UX Design Specifications
 
-## 🛠️ Tools & Technologies
-
-| Purpose | Tool |
+| Specification | Value |
 |---|---|
-| UI/UX Design | Figma |
-| Prototyping | Figma Interactive Prototyping |
-| Design Approach | User-Centered Design |
-| Version Control | Git & GitHub |
-
-
-
-## 🎯 Project Objective
-
-To design a visually engaging and user-friendly digital café platform that simplifies menu exploration and online ordering while maintaining a consistent and memorable café brand identity.
-
-
-
-## 📋 Project Information
-
-| | |
-|---|---|
-| **Project Name** | Blend & Brew Café |
-| **Category** | UI/UX Design |
 | **Design Tool** | Figma |
-| **Repository** | GitHub |
+| **Mobile Frame Size** | 393 × 852 px |
+| **Platforms Covered** | Website and Mobile Application |
+| **Typography** | Poppins |
+| **Visual Style** | Warm, minimal, elegant, café-oriented |
+| **Prototype Type** | Interactive Figma prototype |
+
+---
+
+## 🎨 Colour Palette and Typography
+
+### Colour Palette
+
+| Role | Colour |
+|---|---|
+| **Primary** | 🟤 Brown |
+| **Secondary / Background** | 🟡 Cream |
+
+The brown and cream palette gives the design a warm, inviting, café-inspired identity.
+
+### Typography
+
+| Property | Detail |
+|---|---|
+| **Font Family** | Poppins |
+| **Usage** | Applied consistently for readability and visual hierarchy |
+
+---
+
+## 🛠️ Tools and Technologies Used
+
+| Tool | Purpose |
+|---|---|
+| **Figma** | Interface design, layout, and interactive prototyping |
+| **Poppins (Google Fonts)** | Typography |
+
+---
+
+## 🧭 User Journey and Navigation Flow
+
+The prototype guides users through the following journey:
+
+1. **Landing / Home** – The user enters the Blend & Brew interface.
+2. **Digital Menu** – The user browses café offerings.
+3. **AR Menu Experience** – The user explores menu items through the AR-based concept.
+4. **Table Reservation** – The user accesses the table booking experience.
+
+> 💡 Open the [Figma prototype](https://www.figma.com/proto/HhEQjWblSUQsvlwiM7qf0o/Blend---Brew-Cafe?node-id=4-7&p=f&t=AgU22Qu5fggpr4K1-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A7) to interact with the complete flow.
+
+---
+
+## 📦 Project Scope and Limitations
+
+This is a **UI/UX design and prototyping project**, not a full-stack application.
+
+### ✅ Included in Scope
+
+- UI/UX design of web and mobile interfaces.
+- Digital menu interface design.
+- AR menu concept design.
+- Table reservation interface design.
+- Interactive prototype built in Figma.
+
+### ❌ Not Included
+
+- Backend development.
+- Database integration.
+- Actual payment processing.
+- Functional restaurant booking system.
+- Working AR technology.
+- Live menu updates.
+
+---
+
+## 🚀 Future Enhancements
+
+- Develop the design into a working frontend using a modern web framework.
+- Integrate a real reservation system with backend support.
+- Build a functional AR menu using suitable AR technology.
+- Add online ordering and payment options.
+- Add user accounts, order history, and saved preferences.
+- Add a dynamic menu managed through an admin dashboard.
+- Run usability testing and refine the design based on feedback.
 
 ---
 
 ## 👩‍💻 Author
 
-**Shamira Shaheen S** | Computer Science and Design | Sona College of Technology
+**Shamira Shaheen S**  
+Computer Science and Design, Sona College of Technology  
+GitHub: [@shamira2102](https://github.com/shamira2102)
 
 ---
 
-<div align="center">
 
-☕ **Blend & Brew Café**
+⭐ If you like this project, consider giving it a star!
 
-*Where every cup tells a story, and every click creates an experience.*
+**Designed with ☕ and ❤️**
 
 </div>
