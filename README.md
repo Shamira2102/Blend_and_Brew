@@ -15,7 +15,7 @@
 
 ## 📌 Introduction
 
-**Blend & Brew** is a café-focused **UI/UX design project** created in **Figma**. It presents a warm, elegant, and user-friendly digital experience for café customers across both **website** and **mobile application** interfaces.
+**Blend & Brew** is a cafe-focused **UI/UX design project** created in **Figma**. It presents a warm, elegant, and user-friendly digital experience for café customers across both **website** and **mobile application** interfaces.
 
 The design helps customers explore the café's offerings, interact with a digital menu, experience an AR-based menu concept, and access table reservations through one consistent interface.
 
@@ -39,7 +39,7 @@ Explore the interactive Figma prototype:
 |---|---|
 | **Project Name** | Blend & Brew |
 | **Category** | UI/UX Design |
-| **Project Type** | Café Website and Mobile Application Design |
+| **Project Type** | Cafe Website and Mobile Application Design |
 | **Design Tool** | Figma |
 | **Deliverable** | Interactive Figma Prototype |
 
@@ -93,7 +93,7 @@ The design follows a **warm, minimal, and elegant** visual identity inspired by 
 
 | Feature | Description |
 |---|---|
-| ☕ **Café Digital Interface** | A dedicated interface designed around the Blend & Brew brand |
+| ☕ **Cafe Digital Interface** | A dedicated interface designed around the Blend & Brew brand |
 | 📋 **Digital Menu** | An organized menu experience for exploring café offerings |
 | 🥽 **AR-Based Menu Concept** | An interactive concept for exploring menu items using Augmented Reality |
 | 📅 **Table Reservation** | A digital reservation experience for table booking |
